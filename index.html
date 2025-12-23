@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Music Card</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Howler -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <section
+    class="music-card"
+    style="--main-color: #eab308"
+  >
+    <!-- Poster -->
+    <div class="poster">
+      <img
+        src="data:image/jpeg;base64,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"
+        alt="Music Poster"
+      />
+    </div>
+
+    <!-- Info -->
+    <div class="info">
+      <h3 id="title">Wish You Were Here</h3>
+      <p id="artist">Pink Floyd</p>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-wrapper">
+      <div class="progress-bar" id="progressBar">
+        <div class="progress" id="progress"></div>
+      </div>
+      <div class="time">
+        <span id="currentTime">0:00</span>
+        <span id="duration">3:43</span>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="backward">
+        <i data-lucide="skip-back"></i>
+      </button>
+
+      <button id="playPause" class="play">
+        <i data-lucide="play-circle"></i>
+      </button>
+
+      <button id="forward">
+        <i data-lucide="skip-forward"></i>
+      </button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
