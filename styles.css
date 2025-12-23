@@ -59,7 +59,7 @@ body {
 
 .progress-bar {
   height: 4px;
-  background: #374151;
+  background: grey;
   border-radius: 999px;
   cursor: pointer;
   position: relative;
@@ -91,7 +91,7 @@ body {
 .controls button {
   background: none;
   border: none;
-  color: #cbd5f5;
+  color: grey;
   cursor: pointer;
   transition: color 0.2s;
 }
@@ -101,7 +101,7 @@ body {
 }
 
 .controls .play {
-  color: ;
+  color: grey;
 }
 
 .controls svg {
